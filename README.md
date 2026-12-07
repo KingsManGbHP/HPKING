@@ -1,2 +1,0 @@
-# HPKING
-good HP Gb
